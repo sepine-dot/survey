@@ -1,5 +1,5 @@
 [workspace]
-members = ["crates/survey-core", "crates/survey-server"]
+members = ["crates/survey-core", "crates/survey-server", "crates/survey-storage"]
 resolver = "3"
 
 [workspace.package]

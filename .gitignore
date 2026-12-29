@@ -28,3 +28,9 @@ rustc-ice-*.txt
 /web/dist/
 /web/node_modules/
 .DS_Store
+
+# Local survey responses
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
